@@ -10,7 +10,7 @@ Personal config for Linux/macOS development machines.
 - **karabiner/** - Karabiner-Elements keyboard config (macOS only)
 - **iterm/** - iTerm2 Ctrl+Cmd+V: paste clipboard files/images, uploading them over ssh when the tab is in one (macOS only)
 - **pi/** - pi coding-agent settings, extensions, skills, themes
-- **claude/** - Claude Code statusline
+- **claude/** - Claude Code statusline and skills (`beacon`, `local-subtask`, linked per file)
 - **scripts/** - standalone commands (`svc`, `tmux-claude`, ...); the directory goes on `PATH`
 
 ## Install

@@ -23,3 +23,10 @@ else
     jq '.statusLine = {"type": "command", "command": "bash ~/.claude/statusline-command.sh"}' "$settings" > "$tmp" && mv "$tmp" "$settings"
     echo "✓ statusLine added to ~/.claude/settings.json"
 fi
+
+# Skills: symlink each file (not the dir) so ~/.claude/skills can hold other skills.
+while IFS= read -r -u 3 src; do
+    rel="${src#"$TOOL_DIR"/skills/}"
+    mkdir -p ~/.claude/skills/"$(dirname "$rel")"
+    link_file "$src" ~/.claude/skills/"$rel" "Claude skill $rel"
+done 3< <(find "$TOOL_DIR/skills" -type f)

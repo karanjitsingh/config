@@ -21,7 +21,7 @@ show_usage() {
     echo "              add 'amzn' for the work variant: $0 karabiner amzn"
     echo "  iterm       iTerm2 Ctrl+Cmd+V paste-image binding (macOS only)"
     echo "  pi          pi coding-agent"
-    echo "  claude      Claude Code statusline"
+    echo "  claude      Claude Code statusline + skills"
     echo ""
 }
 
